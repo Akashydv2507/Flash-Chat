@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell userInteractionEnabled="NO" contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="ReusableCell" rowHeight="155" id="KGk-i7-Jjw" customClass="MessageCell" customModule="Flash_Chat_iOS13" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="323" height="155"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="323" height="155"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <stackView opaque="NO" contentMode="scaleToFill" alignment="top" spacing="20" translatesAutoresizingMaskIntoConstraints="NO" id="4W8-fG-8lB">
+                        <rect key="frame" x="10" y="10" width="303" height="135"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="YouAvatar" translatesAutoresizingMaskIntoConstraints="NO" id="Apk-QX-2ZN">
+                                <rect key="frame" x="0.0" y="0.0" width="40" height="40"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="40" id="0yD-Xj-BJe"/>
+                                    <constraint firstAttribute="width" constant="40" id="g94-1c-pV5"/>
+                                </constraints>
+                            </imageView>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Gje-wA-Di4">
+                                <rect key="frame" x="60" y="0.0" width="183" height="121.66666666666667"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="LabelqwertyuiopasdfghjklzxcvbnmLabelqwertyuiopasdfghjklzxcvbnmLabelqwertyuiopasdfghjklzxcvbnm" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="JBw-Vn-wbF">
+                                        <rect key="frame" x="10" y="10" width="163" height="101.66666666666667"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <color key="textColor" name="BrandLightPurple"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <color key="backgroundColor" name="BrandPurple"/>
+                                <constraints>
+                                    <constraint firstItem="JBw-Vn-wbF" firstAttribute="leading" secondItem="Gje-wA-Di4" secondAttribute="leading" constant="10" id="0X5-NA-Rco"/>
+                                    <constraint firstItem="JBw-Vn-wbF" firstAttribute="top" secondItem="Gje-wA-Di4" secondAttribute="top" constant="10" id="EMB-3f-tn2"/>
+                                    <constraint firstAttribute="bottom" secondItem="JBw-Vn-wbF" secondAttribute="bottom" constant="10" id="W9p-y4-Qfe"/>
+                                    <constraint firstAttribute="trailing" secondItem="JBw-Vn-wbF" secondAttribute="trailing" constant="10" id="aCf-O9-rEk"/>
+                                </constraints>
+                            </view>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="MeAvatar" translatesAutoresizingMaskIntoConstraints="NO" id="QgH-6Z-8Ay">
+                                <rect key="frame" x="263" y="0.0" width="40" height="40"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="40" id="Jg7-IH-DMG"/>
+                                    <constraint firstAttribute="height" constant="40" id="vvP-Sf-Hdj"/>
+                                </constraints>
+                            </imageView>
+                        </subviews>
+                    </stackView>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="4W8-fG-8lB" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="10" id="DOr-sf-r65"/>
+                    <constraint firstAttribute="trailing" secondItem="4W8-fG-8lB" secondAttribute="trailing" constant="10" id="VQe-Ki-bXh"/>
+                    <constraint firstItem="4W8-fG-8lB" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="10" id="gNb-Od-f8L"/>
+                    <constraint firstAttribute="bottom" secondItem="4W8-fG-8lB" secondAttribute="bottom" constant="10" id="jA8-qU-oe7"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="label" destination="JBw-Vn-wbF" id="1hi-eB-fuU"/>
+                <outlet property="leftImageView" destination="Apk-QX-2ZN" id="VWM-zL-kVG"/>
+                <outlet property="messageBubble" destination="Gje-wA-Di4" id="xfX-cQ-5bX"/>
+                <outlet property="rightImageView" destination="QgH-6Z-8Ay" id="2oV-Se-igQ"/>
+            </connections>
+            <point key="canvasLocation" x="112.21374045801527" y="77.816901408450704"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="MeAvatar" width="36" height="36"/>
+        <image name="YouAvatar" width="36" height="36"/>
+        <namedColor name="BrandLightPurple">
+            <color red="0.98000001907348633" green="0.9649999737739563" blue="0.99599999189376831" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="BrandPurple">
+            <color red="0.67500001192092896" green="0.43500000238418579" blue="0.9179999828338623" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>
